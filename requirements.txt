@@ -1,0 +1,14 @@
+# Study Pilot AI - Minimal Dependencies for Render FREE Tier
+# 512MB RAM limit - NO heavy AI libraries
+
+flask
+flask-cors
+gunicorn
+numpy
+scikit-learn
+requests
+werkzeug
+
+# Document parsing (lightweight)
+PyPDF2
+python-pptx
